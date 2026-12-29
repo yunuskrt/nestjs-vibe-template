@@ -1,0 +1,9 @@
+# Generated
+coverage
+dist
+package-lock.json
+
+# Docs and Claude Code files are maintained by hand
+*.md
+.claude
+context
